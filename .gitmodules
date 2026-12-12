@@ -1,0 +1,15 @@
+[submodule "upstream/ui-ux-pro-max"]
+	path = upstream/ui-ux-pro-max
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+[submodule "upstream/liquidglass"]
+	path = upstream/liquidglass
+	url = https://github.com/gentpan/liquidglass.git
+[submodule "upstream/liquid-glass-design"]
+	path = upstream/liquid-glass-design
+	url = https://github.com/Ghoscro/liquid-glass-design-skill.git
+[submodule "upstream/liquid-glass-ui"]
+	path = upstream/liquid-glass-ui
+	url = https://github.com/EVEDensity/Liquid-Glass-Skill.git
+[submodule "upstream/apple-design"]
+	path = upstream/apple-design
+	url = https://github.com/dickwu/apple-design-skill.git

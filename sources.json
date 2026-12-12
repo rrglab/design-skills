@@ -1,0 +1,82 @@
+{
+  "schema": "design-skills.v1",
+  "sources": [
+    {
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit": "d638695a5f42a9ccf347025b6703872183d86f1d",
+      "path": "upstream/ui-ux-pro-max/.claude/skills/ui-ux-pro-max/SKILL.md",
+      "license": "MIT (repository; third-party notices may apply)",
+      "status": "source_available_not_runtime_qualified"
+    },
+    {
+      "repository": "https://github.com/gentpan/liquidglass",
+      "commit": "d5db099ef00828496aa2733e4f35542c05a0b1f8",
+      "path": "upstream/liquidglass/skill/liquid-glass-web/SKILL.md",
+      "license": "MIT (repository; third-party notices may apply)",
+      "status": "source_available_not_runtime_qualified"
+    },
+    {
+      "repository": "https://github.com/Ghoscro/liquid-glass-design-skill",
+      "commit": "c3c82e3f7cb16aba10c8ef3837921e31ded11323",
+      "path": "upstream/liquid-glass-design/SKILL.md",
+      "license": "MIT (repository; third-party notices may apply)",
+      "status": "source_available_not_runtime_qualified"
+    },
+    {
+      "repository": "https://github.com/EVEDensity/Liquid-Glass-Skill",
+      "commit": "1e912f9f76ea761678631f25937b1bd838f101b6",
+      "path": "upstream/liquid-glass-ui/SKILL.md",
+      "license": "MIT (repository; third-party notices may apply)",
+      "status": "source_available_not_runtime_qualified"
+    },
+    {
+      "repository": "https://github.com/dickwu/apple-design-skill",
+      "commit": "244c4464ceac61de5aedbf5e406fe4734bade999",
+      "path": "upstream/apple-design/plugin/skills/apple-design/SKILL.md",
+      "license": "MIT (repository; third-party notices may apply)",
+      "status": "source_available_not_runtime_qualified"
+    },
+    {
+      "repository": "https://github.com/al1h3n/apple-skills",
+      "commit": "fd891f302d01b2a70ff4a238a0c6857135f9ba80",
+      "upstream_path": "skills/liquid-glass/SKILL.md",
+      "license": "license_not_verified",
+      "status": "reference_candidate_not_installed"
+    },
+    {
+      "repository": "https://github.com/xenitV1/liquid-glass-skill",
+      "commit": "8cf508b2e5474c80d4ad6a649186f505b8548307",
+      "upstream_path": "SKILL.md",
+      "license": "MIT",
+      "status": "reference_candidate_not_installed"
+    },
+    {
+      "repository": "https://github.com/bowen31337/apple-design",
+      "commit": "c95fa1324ca371d7a8df9564ce8a03ff4bed5465",
+      "upstream_path": "SKILL.md",
+      "license": "license_not_verified",
+      "status": "reference_candidate_not_installed"
+    },
+    {
+      "repository": "https://github.com/Armitanemati/liquid-glass-claude-skill",
+      "commit": "05e99d959198aef012caefaadcd15e088f19c48c",
+      "upstream_path": "SKILL.md",
+      "license": "MIT",
+      "status": "reference_candidate_not_installed"
+    },
+    {
+      "repository": "https://github.com/ngocanhnckh/liquid-glass-frontend-skill",
+      "commit": "451b55d6742d75729d6fd2c1881af13780e6fac5",
+      "upstream_path": "SKILL.md",
+      "license": "MIT",
+      "status": "reference_candidate_not_installed"
+    },
+    {
+      "repository": "https://github.com/naplesblue/apple-design-skill",
+      "commit": "e81692da299d64b9bf38ae26db2d709fc60c8bf3",
+      "upstream_path": "SKILL.md",
+      "license": "license_not_verified",
+      "status": "reference_candidate_not_installed"
+    }
+  ]
+}
